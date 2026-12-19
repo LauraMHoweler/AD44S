@@ -2,7 +2,7 @@
 
 Repositório com os trabalhos práticos desenvolvidos na disciplina de **Aplicações Distribuídas e Concorrentes (AD44S)** na UTFPR – Câmpus Pato Branco.
 
-===============================================================================================
+=====================================================================================
 
 ## Trabalho 2 — Contagem de Números Primos (Serial vs. Paralelo)
 
@@ -32,7 +32,7 @@ javac PrimosParaleloDesafio.java && java PrimosParaleloDesafio
 
 *(Análise completa e gráfico disponíveis em `Trabalho 2 - Primos Thread/Speed-up-Primos.pdf`.)*
 
-===============================================================================================
+=====================================================================================
 
 ## Trabalho 3 — Jogo da Forca (Cliente/Servidor TCP)
 
@@ -54,7 +54,7 @@ java ForcaServidor
 java ForcaCliente
 ```
 
-===============================================================================================
+=====================================================================================
 
 ## Trabalho 4 — Comunicação com gRPC (Java e Node.js)
 
